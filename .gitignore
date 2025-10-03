@@ -1,0 +1,18 @@
+# Byte-compiled / cache / venv
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS files
+.DS_Store
+
+# PyInstaller build
+dist/
+build/
+*.spec
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local settings
+settings.json
